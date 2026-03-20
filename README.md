@@ -218,3 +218,6 @@ The shift is from *"did a disruption happen?"* to *"did this specific person act
 
 We'll be honest about what we don't know yet. We haven't figured out exactly how the sensor fusion performs in noisy real-world conditions. We don't know whether the peer consensus threshold of 3 workers is too high for low-density zones. We're going to find out during Phase 2. That's the point of building it.
 
+Team:BITZAPP
+
+
